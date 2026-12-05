@@ -22,7 +22,7 @@
     "fecha_ingreso": "28 NOVIEMBRE",
     "fecha_fin": "29 NOVIEMBRE",
     "fecha_salida": "PENDIENTE",
-    "oculto": false,
+    "oculto": true,
     "servicio_religioso": "PENDIENTE",
     "destino": "PENDIENTE",
     "sucursal": "inalambrica",
