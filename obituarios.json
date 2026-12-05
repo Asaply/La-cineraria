@@ -70,7 +70,7 @@
     "fecha_ingreso": "16 NOVIEMBRE 2026",
     "fecha_fin": "17 NOVIEMBRE 2026",
     "fecha_salida": "11:30 HRS",
-    "oculto": false,
+    "oculto": true,
     "servicio_religioso": "RESURRECCION DEL SEÑOR",
     "destino": "SERVICIO DE CREMACION",
     "sucursal": "inalambrica",
