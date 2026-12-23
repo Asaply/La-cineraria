@@ -1,5 +1,21 @@
 [
   {
+    "nombre": "SR JESUS ENRIQUE GONZALEZ URQUIZA",
+    "fecha_corta": "23 DICIEMBRE 2026",
+    "fecha": "23 DICIEMBRE 2026",
+    "fecha_ingreso": "22 DICIEMBRE 2026",
+    "fecha_fin": "23 DICIEMBRE 2026",
+    "fecha_salida": "13:00 HRS",
+    "oculto": false,
+    "servicio_religioso": "NUESTRA SEÑORA DEL ROSARIO",
+    "destino": "CEMENTERIO LA PIEDAD",
+    "sucursal": "inalambrica",
+    "sala": "Sucursal Zarco · Sala 1",
+    "direccion": "C. Silvestre Terrazas #6606, Col. Inalámbrica, Chihuahua, Chih.",
+    "maps_url": "https://maps.google.com/?q=C.%20Silvestre%20Terrazas%20%236606%2C%20Col.%20Inal%C3%A1mbrica%2C%20Chihuahua%2C%20Chih.",
+    "foto": "https://raw.githubusercontent.com/Asaply/La-cineraria/main/fotos/1798041101742_Funerales_la_Cineraria.png"
+  },
+  {
     "nombre": "SR ALVARO TARANGO MORENO",
     "fecha_corta": "23 DICIEMBRE 2026",
     "fecha": "23 DICIEMBRE 2026",
